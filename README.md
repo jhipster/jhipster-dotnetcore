@@ -1,5 +1,7 @@
 # generator-jhipster-dotnetcore
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 [![NPM version][npm-image]][npm-url]
 [![Documentation Status](https://readthedocs.org/projects/jhipsternet/badge/?version=latest)](https://jhipsternet.readthedocs.io/en/latest/?badge=latest)
 [![Generator Build Status][github-actions-generator-image]][github-actions-generator-url]
